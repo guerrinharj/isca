@@ -45,3 +45,5 @@ next-env.d.ts
 isca_manual_02.pdf
 
 scripts
+
+/supabase-backup/
